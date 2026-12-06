@@ -1,51 +1,21 @@
 # Owusu Gyasi-Agyei
 
-**Polyglot Software Architect · Hands-On Delivery Leader**
+Polyglot software architect and hands-on delivery leader.
 
-I grew up on 8-bit consoles and rewinding cassette tapes with a pencil. That kind of upbringing sticks with you—it teaches patience, respect for constraints, and a habit of fixing what is actually in front of you instead of over-engineering around it.
+I grew up playing on 8-bit consoles and rewinding cassette tapes with a pencil. That old-school habit never left: understand how things work underneath, and build software that holds up once real users depend on it.
 
-Today I work at modern delivery speed, helping organisations design dependable software and actually get it into production. I still write code, review architecture, and stay close to the metal, while also working day-to-day across the human side of software—guiding project managers, system analysts, software engineers, and clients in high-performance environments so everyone is solving the same problem.
+Day to day, I still write code and design architecture while leading project managers, system analysts, and software developers alongside clients in demanding environments. Staying close to the code keeps my architectural decisions grounded, and working directly with the people on both sides of a build keeps projects moving when requirements shift.
 
----
+## AI and high-speed delivery
 
-### What I Bring to an Organisation
+AI writes code quickly, and I use modern tooling where it helps. Even so, the human mind cannot be replaced, whatever businesses might want to believe right now. Deciding what to build, weighing real trade-offs, verifying what goes into production, and taking responsibility when something breaks still come down to people who understand both the system and the organisation using it.
 
-- **Architecture Built to Last** — Pragmatic, polyglot system design shaped by real production constraints rather than fashion. I focus on clear boundaries, maintainability, and systems a team can still reason about two years after launch.
-- **Calm, Cross-Functional Delivery** — Good architecture fails when people are misaligned. I bridge technical decisions with commercial reality—keeping clients, analysts, project managers, and engineers moving together under pressure without losing quality or trust.
-- **Hands-On Technical Depth** — Comfortable moving from an executive trade-off conversation straight into backend services, web and mobile clients, data flows, or deployment infrastructure.
-- **Human Judgment in an AI-Accelerated Era** — AI writes code quickly, and I use modern tooling to move fast where speed helps. Still, code generation is only one slice of software delivery. Defining the right problem, owning the trade-offs, verifying what ships, and keeping teams accountable still belong to the human mind—even when the market briefly forgets it.
+## Where I have led work
 
----
+I have led projects from an architectural and delivery perspective across telecommunications, e-commerce, and gaming, and I build my own software end to end. Working across those different environments gave me a practical instinct for stepping into complex organisations and turning messy requirements into software a team can still maintain years later.
 
-### Industries & Perspective
+## Tools I work with
 
-Rather than listing employers, what matters is the breadth of environments I have led from both an architectural and delivery perspective:
+I pick languages and platforms to fit the problem. My work spans Go, TypeScript, Python, Dart (Flutter), Java, and Rust, across Svelte, Angular, Next.js, PWAs, and Tauri desktop apps. On the systems side, I work with distributed and multi-tenant backends, API design, Docker, Linux infrastructure, CI/CD, and AI-assisted engineering workflows.
 
-- **Telecommunications** — Leading architecture and delivery across large-scale, customer- and partner-facing ecosystems where reliability, integration discipline, and operational continuity are non-negotiable.
-- **E-Commerce** — Designing and shipping commercial platforms and digital workflows built around speed, conversion, and everyday operational clarity.
-- **Gaming** — Carrying forward instincts shaped by real-time, performance-conscious software where responsiveness and user experience leave no room to hide.
-- **Independent Software** — Continuously designing, building, and shipping my own software end-to-end—staying sharp on modern tooling, product thinking, and full ownership from idea to production.
-
----
-
-### Technical Range
-
-I choose tools for the job rather than tying my identity to one stack:
-
-- **Languages:** Go · TypeScript · Python · Dart (Flutter) · Java · Rust
-- **Web & Client:** Svelte · Angular · Next.js · Progressive Web Apps · Desktop (Tauri)
-- **Systems & Delivery:** Distributed & multi-tenant backends · API design · Docker & Linux infrastructure · CI/CD · Observability · AI-assisted engineering workflows & guardrails
-
----
-
-### How I Work
-
-- **Fix the tape with a pencil first.** Reach for the simplest solution that genuinely holds up before adding machinery.
-- **Speed means nothing without verification.** Fast drafts are cheap; reliable, tested releases earn trust.
-- **Software is still a human craft.** Clear thinking, honest communication, and steady leadership outperform hype every time.
-
----
-
-Most of my active commercial and independent work lives in private repositories. If you are looking for an experienced, hands-on architect and delivery partner to talk through a hard problem or an upcoming build:
-
-**[Connect](mailto:owusu.kga@gmail.com)**
+My active commercial and personal projects sit in private repositories for now. If you want to talk through an architecture problem or an upcoming build, reach out here: [Connect](mailto:owusu.kga@gmail.com).
