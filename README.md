@@ -2,9 +2,9 @@
 
 Polyglot software architect and hands-on delivery leader.
 
-I grew up playing on 8-bit consoles and rewinding cassette tapes with a pencil. That old-school habit never left: understand how things work underneath, and build software that holds up once real users depend on it.
+I help organisations design and ship dependable software when the technical stakes are high. My focus is straightforward: understand how things work underneath and build software that holds up once real users depend on it.
 
-Day to day, I still write code and design architecture while leading project managers, system analysts, and software developers alongside clients in demanding environments. Staying close to the code keeps my architectural decisions grounded, and working directly with the people on both sides of a build keeps projects moving when requirements shift.
+Large builds usually stall when technical decisions drift away from what the business needs. Day to day, I close that gap by writing code and owning system architecture while leading project managers, system analysts, and software developers directly alongside clients. Staying in the code keeps architectural decisions practical, and working directly with clients and teams keeps delivery moving when priorities shift.
 
 ## AI and high-speed delivery
 
