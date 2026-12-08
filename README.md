@@ -14,4 +14,4 @@ I have spent years leading projects from an architectural and delivery perspecti
 
 I pick languages and platforms to fit the problem. My work spans Go, TypeScript, Python, Dart (Flutter), Java, and Rust, across Svelte, Angular, Next.js, PWAs, and Tauri desktop apps. On the systems side, I work with distributed and multi-tenant backends, API design, Docker, Linux infrastructure, and CI/CD.
 
-My active commercial and personal projects sit in private repositories for now. If you are looking for an experienced architect and delivery leader to help shape a system or steady a demanding build, reach out here: [Connect](mailto:owusu.kga@gmail.com).
+If you are looking for an experienced architect and delivery leader to help shape a system or steady a demanding build, reach out here: [Connect](mailto:owusu.kga@gmail.com).
